@@ -21,7 +21,7 @@ RUTA_METRICAS = RAIZ / "docs" / "metricas.json"
 URL_DATASET = "https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews"
 # Reemplaza estos enlaces con los de tu repositorio y tu app desplegada.
 URL_REPO = "https://github.com/luis2004medinadiaz-pixel/analizador-sentimientos"
-URL_APP = "https://analizador-sentimientos.streamlit.app"
+URL_APP = "https://sentimientos-luis.streamlit.app"
 
 EJEMPLOS = {
     "😊 Positiva": (

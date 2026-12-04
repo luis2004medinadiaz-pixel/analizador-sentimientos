@@ -21,7 +21,7 @@
 | Recurso | Enlace |
 |:---|:---|
 | 📦 **Repositorio en GitHub** | https://github.com/luis2004medinadiaz-pixel/analizador-sentimientos |
-| 🌐 **Aplicación en Streamlit** | https://analizador-sentimientos.streamlit.app |
+| 🌐 **Aplicación en Streamlit** | https://sentimientos-luis.streamlit.app |
 | 📓 **Notebook en Google Colab** | https://colab.research.google.com/github/luis2004medinadiaz-pixel/analizador-sentimientos/blob/main/entrenamiento.ipynb |
 | 📊 **Dataset en Kaggle** | https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews |
 
@@ -149,7 +149,9 @@ reemplazarla por una captura de pantalla de la celda de evaluación en Colab.*
 | *"The coffee tasted stale and burnt, and the bag arrived completely damaged. Terrible quality for the price. I want my money back."* | 😞 **Negativo** | 99.3 % |
 | *"The product is okay. It does what it says, but the flavor is nothing special and the price seems a bit high for what you get."* | 😐 **Neutral** | 98.4 % |
 
-Las tres pruebas se ejecutaron sobre el modelo cargado en la app, sin errores.
+Las tres pruebas se ejecutaron en la aplicación desplegada
+(https://sentimientos-luis.streamlit.app) sobre el modelo cargado en producción,
+sin errores.
 
 ---
 
@@ -221,7 +223,7 @@ python entrenar_modelo.py
    - **Branch:** `main`
    - **Main file path:** `app.py`
 5. Presiona **Deploy** y espera a que instale `requirements.txt`.
-6. Abre la URL pública (`https://analizador-sentimientos.streamlit.app`) y realiza las
+6. Abre la URL pública (`https://sentimientos-luis.streamlit.app`) y realiza las
    tres pruebas en vivo.
 
 > **Solución de problemas:** si el modelo no carga, verifica que
