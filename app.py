@@ -1,10 +1,3 @@
-"""Servicio web de análisis de sentimientos (NLP).
-
-Aplicación Streamlit que carga un pipeline TF-IDF + Regresión Logística
-entrenado con Amazon Fine Food Reviews y clasifica reseñas en:
-Positivo, Neutral o Negativo.
-"""
-
 from __future__ import annotations
 
 import json
