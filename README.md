@@ -102,6 +102,10 @@ Se utilizó la **Ruta A** de la guía: un pipeline de Scikit-Learn exportado con
 | Archivo exportado | `modelo_sentimientos.joblib` (≈ 1.95 MB) |
 | Versión de Scikit-Learn | 1.9.1 |
 
+> Durante el entrenamiento se concatenó el título de la reseña (`Summary`) con
+> el cuerpo (`Text`) para aportar contexto; la app recibe únicamente el texto
+> que escribe el usuario.
+
 **Limpieza aplicada al texto** (`preprocesamiento.py`):
 
 1. Decodificación de entidades HTML y eliminación de etiquetas.
