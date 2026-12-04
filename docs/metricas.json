@@ -1,0 +1,67 @@
+{
+  "dataset": "Amazon Fine Food Reviews (Kaggle)",
+  "registros_entrenamiento": 13510,
+  "registros_prueba": 3378,
+  "exactitud": 0.7466,
+  "reporte_clasificacion": {
+    "Negativo": {
+      "precision": 0.743006993006993,
+      "recall": 0.7575757575757576,
+      "f1-score": 0.7502206531332745,
+      "support": 1122.0
+    },
+    "Neutral": {
+      "precision": 0.650749063670412,
+      "recall": 0.6477166821994408,
+      "f1-score": 0.6492293320878094,
+      "support": 1073.0
+    },
+    "Positivo": {
+      "precision": 0.8379073756432247,
+      "recall": 0.8258664412510567,
+      "f1-score": 0.831843337590464,
+      "support": 1183.0
+    },
+    "accuracy": 0.7465956187092955,
+    "macro avg": {
+      "precision": 0.7438878107735433,
+      "recall": 0.7437196270087516,
+      "f1-score": 0.7437644409371827,
+      "support": 3378.0
+    },
+    "weighted avg": {
+      "precision": 0.7469366538952436,
+      "recall": 0.7465956187092955,
+      "f1-score": 0.7467262624379137,
+      "support": 3378.0
+    }
+  },
+  "matriz_confusion": {
+    "etiquetas": [
+      "Negativo",
+      "Neutral",
+      "Positivo"
+    ],
+    "matriz": [
+      [
+        850,
+        220,
+        52
+      ],
+      [
+        241,
+        695,
+        137
+      ],
+      [
+        53,
+        153,
+        977
+      ]
+    ]
+  },
+  "version_scikit_learn": "1.9.1",
+  "semilla": 42,
+  "ngramas": "(1, 2)",
+  "max_features": 60000
+}
