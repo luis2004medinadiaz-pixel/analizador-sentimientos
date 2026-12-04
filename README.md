@@ -226,49 +226,5 @@ python entrenar_modelo.py
 6. Abre la URL pública (`https://sentimientos-luis.streamlit.app`) y realiza las
    tres pruebas en vivo.
 
-> **Solución de problemas:** si el modelo no carga, verifica que
-> `modelo_sentimientos.joblib` esté en la raíz del repositorio y que la versión
-> de `scikit-learn` de `requirements.txt` coincida con la usada en Colab.
 
----
-
-## ✅ Checklist de entrega
-
-- [ ] Repositorio público con `app.py`, `requirements.txt`, el modelo, el
-      notebook y el `README.md`.
-- [ ] `README.md` con nombre del estudiante, descripción, enlace al dataset de
-      Kaggle, enlace al notebook de Colab y enlace a la app.
-- [ ] Aplicación desplegada y accesible sin restricciones en Streamlit.
-- [ ] Tres pruebas en vivo: positiva, negativa y neutral.
-- [ ] Dos capturas en el `README.md`: métricas en Colab y app funcionando.
-- [ ] Enlaces actualizados en `app.py` (`URL_REPO` y `URL_APP`).
-
----
-
-## ⚠️ Limitaciones y trabajo futuro
-
-- El modelo se entrenó con reseñas en **inglés**; su desempeño en español es
-  limitado. Una mejora sería entrenar con un corpus multilingüe.
-- La clase **Neutral** tiene menor F1 por la ambigüedad natural de las reseñas
-  de 3 estrellas.
-- TF-IDF no captura bien el contexto, el sarcasmo ni las negaciones complejas.
-  Como trabajo futuro se podría comparar con un modelo basado en
-  transformers (por ejemplo, BETO para español).
-- El modelo es un clasificador académico: no debe usarse para decisiones
-  comerciales críticas sin supervisión humana.
-
----
-
-## 📚 Referencias
-
-- [Amazon Fine Food Reviews — Kaggle](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
-- [Scikit-learn: Working With Text Data](https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
-- [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud)
-- [Joblib: Persisting models](https://joblib.readthedocs.io/en/stable/persistence.html)
-
----
-
-<p align="center">
-  Proyecto académico de <b>Computación en La Nube</b> · Docente: Ing. Asalia Zavala<br>
-  Desarrollado con Python, Scikit-Learn, Google Colab, GitHub y Streamlit.
 </p>
