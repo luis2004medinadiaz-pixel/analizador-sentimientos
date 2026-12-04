@@ -20,8 +20,8 @@ RUTA_MODELO = RAIZ / "modelo_sentimientos.joblib"
 RUTA_METRICAS = RAIZ / "docs" / "metricas.json"
 URL_DATASET = "https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews"
 # Reemplaza estos enlaces con los de tu repositorio y tu app desplegada.
-URL_REPO = "https://github.com/TU-USUARIO/analizador-sentimientos"
-URL_APP = "https://TU-PROYECTO.streamlit.app"
+URL_REPO = "https://github.com/luis2004medinadiaz-pixel/analizador-sentimientos"
+URL_APP = "https://analizador-sentimientos.streamlit.app"
 
 EJEMPLOS = {
     "😊 Positiva": (

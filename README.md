@@ -11,24 +11,8 @@
 > **Actividad:** Servicio Web de Análisis de Sentimientos (NLP)
 > **Asignatura:** Computación en La Nube
 > **Docente:** Ing. Asalia Zavala
-> **Estudiante:** **[TU NOMBRE COMPLETO]**
-> **Modalidad:** Individual · **Fecha de entrega:** [DD/MM/AAAA]
-
----
-
-## ⚠️ Antes de publicar este proyecto
-
-Reemplaza todos los valores entre corchetes (`[ ... ]`) con tus datos y crea los
-enlaces reales:
-
-1. `[TU NOMBRE COMPLETO]` → tu nombre (también en el notebook y en `LICENSE`).
-2. `[TU-USUARIO]` → tu usuario de GitHub.
-3. `[TU-PROYECTO]` → el nombre que te asigne Streamlit Community Cloud.
-4. `[TU-USUARIO]` en el enlace de Colab (se abre directo desde GitHub, sin
-   necesidad de subir el notebook a Drive).
-5. En `app.py`, actualiza las constantes `URL_REPO` y `URL_APP`.
-6. Conserva las capturas de `docs/` o reemplázalas por capturas reales de tu
-   Colab y de tu app desplegada.
+> **Estudiante:** **Luis Medina Díaz**
+> **Modalidad:** Individual · **Fecha de entrega:** 03/12/2026
 
 ---
 
@@ -36,9 +20,9 @@ enlaces reales:
 
 | Recurso | Enlace |
 |:---|:---|
-| 📦 **Repositorio en GitHub** | https://github.com/[TU-USUARIO]/analizador-sentimientos |
-| 🌐 **Aplicación en Streamlit** | https://[TU-PROYECTO].streamlit.app |
-| 📓 **Notebook en Google Colab** | https://colab.research.google.com/github/[TU-USUARIO]/analizador-sentimientos/blob/main/entrenamiento.ipynb |
+| 📦 **Repositorio en GitHub** | https://github.com/luis2004medinadiaz-pixel/analizador-sentimientos |
+| 🌐 **Aplicación en Streamlit** | https://analizador-sentimientos.streamlit.app |
+| 📓 **Notebook en Google Colab** | https://colab.research.google.com/github/luis2004medinadiaz-pixel/analizador-sentimientos/blob/main/entrenamiento.ipynb |
 | 📊 **Dataset en Kaggle** | https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews |
 
 ---
@@ -197,7 +181,7 @@ Requisitos: Python 3.11 o superior.
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/[TU-USUARIO]/analizador-sentimientos.git
+git clone https://github.com/luis2004medinadiaz-pixel/analizador-sentimientos.git
 cd analizador-sentimientos
 
 # 2. Crear y activar un entorno virtual
@@ -233,11 +217,11 @@ python entrenar_modelo.py
 2. Ingresa a <https://share.streamlit.io> e inicia sesión con GitHub.
 3. Haz clic en **Create app**.
 4. Selecciona:
-   - **Repository:** `[TU-USUARIO]/analizador-sentimientos`
+   - **Repository:** `luis2004medinadiaz-pixel/analizador-sentimientos`
    - **Branch:** `main`
    - **Main file path:** `app.py`
 5. Presiona **Deploy** y espera a que instale `requirements.txt`.
-6. Abre la URL pública (`https://[TU-PROYECTO].streamlit.app`) y realiza las
+6. Abre la URL pública (`https://analizador-sentimientos.streamlit.app`) y realiza las
    tres pruebas en vivo.
 
 > **Solución de problemas:** si el modelo no carga, verifica que
